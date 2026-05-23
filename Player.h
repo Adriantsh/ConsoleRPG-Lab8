@@ -9,6 +9,8 @@ private:
     int maxHealth;
     int attackPower;
     Inventory inventory;
+    int x;
+    int y;
 public:
     // constructors and destructor
     Player();
@@ -33,7 +35,16 @@ public:
         { return maxHealth; }
     int getAttackPower() const
         { return attackPower; }
+    int getX() const
+        { return x; }
+    int getY() const
+        { return y; }
 
     // display stats to terminal
     void displayStatus() const;
+
+    void setX(int x)
+        { this->x = x; }
+    void setY(int y)
+        { this->y = y; }
 };

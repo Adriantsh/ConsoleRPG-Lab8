@@ -2,33 +2,14 @@
 #include <iostream>
 
 
-// NEW CONSTRUCTORS
-// default constructor
 Player::Player()
-    : name("Hero"), health(100), maxHealth(100), attackPower(10), inventory(10) {
+    : name("Hero"), health(100), maxHealth(100), attackPower(10), inventory(10), x(0), y(0) {
 }
 
 // overloarded constructor
 Player::Player(std::string name, int health, int attackPower)
-    : name(name), health(health), maxHealth(health), attackPower(attackPower), inventory(10) {
+    : name(name), health(health), maxHealth(health), attackPower(attackPower), inventory(10), x(0), y(0) {
 }
-
-// OLD CONSTRUCTORS
-/*
-// default constructor
-Player::Player() {
-    name = "Hero";
-    health = 100;
-    maxHealth = 100;
-    attackPower = 10;
-}
-// overloaded constructor
-Player::Player(std::string name, int health, int attackPower) {
-    this->name = name;
-    this->health = health;
-    this->attackPower = attackPower;
-    maxHealth = health;
-*/
 
 // destructor
 Player::~Player() {
